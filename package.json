@@ -1,5 +1,5 @@
 {
-    "name": "@ryuu-reinzz/baileys",
+    "name": "@desaofficial/baileys",
     "type": "module",
     "main": "lib/index.js",
     "exports": {
