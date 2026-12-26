@@ -1,5 +1,5 @@
 {
-    "name": "@desaofficiall/baileys",
+    "name": "@whiskeysockets/baileys",
     "type": "module",
     "main": "lib/index.js",
     "exports": {
